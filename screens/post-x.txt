@@ -1,3 +1,5 @@
-Nebula Launcher : un launcher PC qui dit la vérité sur l’émulation Xbox Series. 53 couches détectées, un verdict honnête pour TA machine, les builds officiels téléchargés dans l’app. Sur mon laptop 8 Go : menus + cinématique, image noire. Windows, gratuit.
+Nebula Launcher 0.1.0 : un launcher PC honnête pour l’émulation Xbox Series. 53 couches détectées, un verdict pour TA machine, les builds officiels téléchargés dans l’app. Sur mon 8 Go : menus, image noire. Gratuit, Windows.
+
+https://github.com/Killurassoul/nebula-launcher/releases/latest
 
 #GTA6 #XboxSeries
