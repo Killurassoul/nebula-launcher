@@ -1,0 +1,28 @@
+{
+  "id": "citron",
+  "name": "Citron",
+  "platform": "Nintendo Switch",
+  "kind": "emulator",
+  "homepage": "https://citron-emu.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\citron",
+      "C:\\Emulators\\Citron",
+      "%LOCALAPPDATA%\\citron"
+    ],
+    "executables": [
+      "citron.exe"
+    ]
+  },
+  "launch": {
+    "executable": "citron.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "citron.log",
+    "tail": 200
+  }
+}

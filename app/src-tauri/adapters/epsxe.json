@@ -1,0 +1,29 @@
+{
+  "id": "epsxe",
+  "name": "ePSXe",
+  "platform": "PlayStation",
+  "kind": "emulator",
+  "homepage": "https://www.epsxe.com",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\ePSXe",
+      "%APPDATA%\\ePSXe"
+    ],
+    "executables": [
+      "ePSXe.exe"
+    ]
+  },
+  "launch": {
+    "executable": "ePSXe.exe",
+    "args": [
+      "-nogui",
+      "-loadbin",
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "epsxe.log",
+    "tail": 200
+  }
+}

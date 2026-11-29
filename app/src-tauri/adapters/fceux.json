@@ -1,0 +1,27 @@
+{
+  "id": "fceux",
+  "name": "FCEUX",
+  "platform": "NES",
+  "kind": "emulator",
+  "homepage": "https://fceux.com",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\FCEUX",
+      "%APPDATA%\\FCEUX"
+    ],
+    "executables": [
+      "fceux.exe"
+    ]
+  },
+  "launch": {
+    "executable": "fceux.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "fceux.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "victory-fork",
+  "name": "victory-fork",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/fxceless/victory-fork",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\victory-fork",
+      "%USERPROFILE%\\victory-fork",
+      "C:\\Emulators\\victory-fork",
+      "C:\\Tools\\victory-fork"
+    ],
+    "executables": [
+      "victory.exe",
+      "victory-fork.exe"
+    ]
+  },
+  "launch": {
+    "executable": "victory.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

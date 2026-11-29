@@ -1,0 +1,28 @@
+{
+  "id": "mupen64plus",
+  "name": "Mupen64Plus",
+  "platform": "Nintendo 64",
+  "kind": "emulator",
+  "homepage": "https://mupen64plus.org",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\Mupen64Plus",
+      "%APPDATA%\\Mupen64Plus"
+    ],
+    "executables": [
+      "mupen64plus-ui-console.exe",
+      "mupen64plus.exe"
+    ]
+  },
+  "launch": {
+    "executable": "mupen64plus-ui-console.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "mupen64plus.log",
+    "tail": 200
+  }
+}

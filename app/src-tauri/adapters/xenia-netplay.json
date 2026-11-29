@@ -1,0 +1,30 @@
+{
+  "id": "xenia-netplay",
+  "name": "Xenia Canary Netplay",
+  "platform": "Xbox 360",
+  "kind": "emulator",
+  "homepage": "https://github.com/AdrianCassar/xenia-canary",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\Xenia Netplay",
+      "%USERPROFILE%\\Downloads\\Xenia Netplay",
+      "C:\\Emulators\\Xenia Netplay"
+    ],
+    "executables": [
+      "xenia_canary.exe",
+      "xenia_netplay.exe",
+      "xenia.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xenia_canary.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xenia.log",
+    "tail": 200
+  }
+}

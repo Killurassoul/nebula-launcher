@@ -1,0 +1,28 @@
+{
+  "id": "dexnom-victory",
+  "name": "DexNom (AMD)",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/DexNom/VIctory",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\DexNom",
+      "%USERPROFILE%\\DexNom",
+      "C:\\Emulators\\DexNom",
+      "C:\\Tools\\DexNom"
+    ],
+    "executables": [
+      "dexnom.exe",
+      "victory.exe"
+    ]
+  },
+  "launch": {
+    "executable": "dexnom.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

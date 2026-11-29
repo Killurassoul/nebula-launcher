@@ -1,0 +1,29 @@
+{
+  "id": "kelvaroq",
+  "name": "Kelvaroq",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/stellarr-studio/kelvaroq",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\kelvaroq",
+      "%USERPROFILE%\\kelvaroq",
+      "C:\\Emulators\\Kelvaroq",
+      "C:\\Tools\\Kelvaroq"
+    ],
+    "executables": [
+      "kelvaroq-engine.exe",
+      "kelvaroq.exe",
+      "victory.exe"
+    ]
+  },
+  "launch": {
+    "executable": "kelvaroq-engine.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

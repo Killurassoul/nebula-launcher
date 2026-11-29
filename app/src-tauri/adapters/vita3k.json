@@ -1,0 +1,28 @@
+{
+  "id": "vita3k",
+  "name": "Vita3K",
+  "platform": "PlayStation Vita",
+  "kind": "emulator",
+  "homepage": "https://vita3k.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Vita3K",
+      "C:\\Emulators\\Vita3K",
+      "%LOCALAPPDATA%\\Vita3K"
+    ],
+    "executables": [
+      "Vita3K.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Vita3K.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "vita3k.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dolphin",
+  "name": "Dolphin",
+  "platform": "GameCube / Wii",
+  "kind": "emulator",
+  "homepage": "https://dolphin-emu.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Dolphin",
+      "C:\\Emulators\\Dolphin",
+      "%LOCALAPPDATA%\\Dolphin",
+      "%LOCALAPPDATA%\\Programs\\Dolphin"
+    ],
+    "executables": [
+      "Dolphin.exe",
+      "dolphin.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Dolphin.exe",
+    "args": [
+      "-b",
+      "-e",
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "Logs\\dolphin.log",
+    "tail": 200
+  }
+}

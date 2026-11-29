@@ -1,0 +1,30 @@
+{
+  "id": "ppsspp",
+  "name": "PPSSPP",
+  "platform": "PlayStation Portable",
+  "kind": "emulator",
+  "homepage": "https://www.ppsspp.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\PPSSPP",
+      "C:\\Emulators\\PPSSPP",
+      "%LOCALAPPDATA%\\PPSSPP"
+    ],
+    "executables": [
+      "PPSSPPWindows64.exe",
+      "PPSSPPWindows.exe",
+      "PPSSPP.exe"
+    ]
+  },
+  "launch": {
+    "executable": "PPSSPPWindows64.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "PPSSPP.log",
+    "tail": 200
+  }
+}

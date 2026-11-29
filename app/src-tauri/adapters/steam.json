@@ -1,0 +1,25 @@
+{
+  "id": "steam",
+  "name": "Steam",
+  "platform": "PC",
+  "kind": "store",
+  "homepage": "https://store.steampowered.com",
+  "detect": {
+    "paths": [
+      "C:\\Program Files (x86)\\Steam",
+      "C:\\Program Files\\Steam"
+    ],
+    "executables": [
+      "steam.exe"
+    ]
+  },
+  "launch": {
+    "executable": "steam.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "logs\\content_log.txt",
+    "tail": 100
+  }
+}

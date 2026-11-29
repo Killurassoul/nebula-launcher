@@ -1,0 +1,30 @@
+{
+  "id": "duckstation",
+  "name": "DuckStation",
+  "platform": "PlayStation",
+  "kind": "emulator",
+  "homepage": "https://www.duckstation.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\DuckStation",
+      "C:\\Emulators\\DuckStation",
+      "%LOCALAPPDATA%\\DuckStation"
+    ],
+    "executables": [
+      "duckstation-qt-x64-ReleaseLTCG.exe",
+      "duckstation-qt-x64-ReleaseAVX2.exe",
+      "duckstation.exe"
+    ]
+  },
+  "launch": {
+    "executable": "duckstation-qt-x64-ReleaseLTCG.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "duckstation.log",
+    "tail": 200
+  }
+}

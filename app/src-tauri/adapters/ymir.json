@@ -1,0 +1,27 @@
+{
+  "id": "ymir",
+  "name": "Ymir",
+  "platform": "Saturn",
+  "kind": "emulator",
+  "homepage": "https://github.com/StrikerX3/Ymir",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Ymir",
+      "C:\\Emulators\\Ymir"
+    ],
+    "executables": [
+      "ymir.exe"
+    ]
+  },
+  "launch": {
+    "executable": "ymir.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "ymir.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fbneo",
+  "name": "FinalBurn Neo",
+  "platform": "Arcade",
+  "kind": "emulator",
+  "homepage": "https://github.com/finalburnneo/FBNeo",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\FBNeo",
+      "C:\\Emulators\\FinalBurn Neo"
+    ],
+    "executables": [
+      "fbneo.exe"
+    ]
+  },
+  "launch": {
+    "executable": "fbneo.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "fbneo.log",
+    "tail": 200
+  }
+}

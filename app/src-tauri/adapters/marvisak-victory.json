@@ -1,0 +1,28 @@
+{
+  "id": "marvisak-victory",
+  "name": "VIctory (Marvisak)",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/Marvisak/VIctory",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\VIctory",
+      "%USERPROFILE%\\VIctory",
+      "C:\\Emulators\\VIctory",
+      "C:\\Tools\\VIctory"
+    ],
+    "executables": [
+      "victory.exe",
+      "VIctory.exe"
+    ]
+  },
+  "launch": {
+    "executable": "victory.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

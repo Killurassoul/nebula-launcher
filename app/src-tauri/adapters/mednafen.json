@@ -1,0 +1,27 @@
+{
+  "id": "mednafen",
+  "name": "Mednafen",
+  "platform": "Multi-systèmes",
+  "kind": "emulator",
+  "homepage": "https://mednafen.github.io",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\Mednafen",
+      "%APPDATA%\\Mednafen"
+    ],
+    "executables": [
+      "mednafen.exe"
+    ]
+  },
+  "launch": {
+    "executable": "mednafen.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "stdout.txt",
+    "tail": 200
+  }
+}

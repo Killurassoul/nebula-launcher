@@ -1,0 +1,27 @@
+{
+  "id": "kega-fusion",
+  "name": "Kega Fusion",
+  "platform": "Mega Drive / Genesis",
+  "kind": "emulator",
+  "homepage": "https://www.carpeludum.com/kega-fusion",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\Kega Fusion",
+      "%APPDATA%\\Kega Fusion"
+    ],
+    "executables": [
+      "Fusion.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Fusion.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "fusion.log",
+    "tail": 200
+  }
+}

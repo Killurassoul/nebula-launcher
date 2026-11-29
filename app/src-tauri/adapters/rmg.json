@@ -1,0 +1,28 @@
+{
+  "id": "rmg",
+  "name": "RMG",
+  "platform": "Nintendo 64",
+  "kind": "emulator",
+  "homepage": "https://github.com/Rosalie241/RMG",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\RMG",
+      "C:\\Emulators\\RMG",
+      "%LOCALAPPDATA%\\RMG"
+    ],
+    "executables": [
+      "RMG.exe"
+    ]
+  },
+  "launch": {
+    "executable": "RMG.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "RMG.log",
+    "tail": 200
+  }
+}

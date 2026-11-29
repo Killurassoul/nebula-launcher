@@ -1,0 +1,28 @@
+{
+  "id": "xcl",
+  "name": "XCL",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/xcl-dev/xcl",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\xcl",
+      "%LOCALAPPDATA%\\XCL",
+      "%USERPROFILE%\\xcl",
+      "C:\\Emulators\\xcl",
+      "C:\\Tools\\xcl"
+    ],
+    "executables": [
+      "xcl.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xcl.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xcl.log",
+    "tail": 200
+  }
+}

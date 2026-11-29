@@ -1,0 +1,31 @@
+{
+  "id": "xsemu-core",
+  "name": "XSEmu Core",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/xemu-project/xemu",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\XCL",
+      "%LOCALAPPDATA%\\XSEmu",
+      "%LOCALAPPDATA%\\Programs\\XSEmu",
+      "C:\\Emulators\\XSEmu"
+    ],
+    "executables": [
+      "XSEmu.exe",
+      "xemu.exe",
+      "xcl.exe"
+    ]
+  },
+  "launch": {
+    "executable": "XSEmu.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xemu.log",
+    "tail": 200
+  }
+}

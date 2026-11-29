@@ -1,0 +1,25 @@
+{
+  "id": "epic",
+  "name": "Epic Games",
+  "platform": "PC",
+  "kind": "store",
+  "homepage": "https://store.epicgames.com",
+  "detect": {
+    "paths": [
+      "C:\\Program Files (x86)\\Epic Games\\Launcher\\Portal\\Binaries\\Win32",
+      "C:\\Program Files\\Epic Games\\Launcher\\Portal\\Binaries\\Win32"
+    ],
+    "executables": [
+      "EpicGamesLauncher.exe"
+    ]
+  },
+  "launch": {
+    "executable": "EpicGamesLauncher.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "logs\\EpicGamesLauncher.log",
+    "tail": 100
+  }
+}

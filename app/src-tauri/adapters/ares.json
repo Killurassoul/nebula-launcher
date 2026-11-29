@@ -1,0 +1,28 @@
+{
+  "id": "ares",
+  "name": "ares",
+  "platform": "Multi-systèmes",
+  "kind": "emulator",
+  "homepage": "https://ares-emu.net",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\ares",
+      "C:\\Emulators\\ares",
+      "%LOCALAPPDATA%\\ares"
+    ],
+    "executables": [
+      "ares.exe"
+    ]
+  },
+  "launch": {
+    "executable": "ares.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "ares.log",
+    "tail": 200
+  }
+}

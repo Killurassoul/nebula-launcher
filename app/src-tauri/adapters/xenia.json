@@ -1,0 +1,29 @@
+{
+  "id": "xenia",
+  "name": "Xenia",
+  "platform": "Xbox 360",
+  "kind": "emulator",
+  "homepage": "https://xenia.jp",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\Xenia",
+      "%USERPROFILE%\\Xenia",
+      "C:\\Emulators\\Xenia"
+    ],
+    "executables": [
+      "xenia.exe",
+      "xenia_canary.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xenia.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xenia.log",
+    "tail": 200
+  }
+}

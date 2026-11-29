@@ -1,0 +1,25 @@
+{
+  "id": "gog",
+  "name": "GOG Galaxy",
+  "platform": "PC",
+  "kind": "store",
+  "homepage": "https://www.gog.com/galaxy",
+  "detect": {
+    "paths": [
+      "C:\\Program Files (x86)\\GOG Galaxy",
+      "C:\\Program Files\\GOG Galaxy"
+    ],
+    "executables": [
+      "GalaxyClient.exe"
+    ]
+  },
+  "launch": {
+    "executable": "GalaxyClient.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "logs\\GalaxyClient.log",
+    "tail": 100
+  }
+}

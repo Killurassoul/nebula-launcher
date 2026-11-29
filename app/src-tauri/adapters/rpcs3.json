@@ -1,0 +1,29 @@
+{
+  "id": "rpcs3",
+  "name": "RPCS3",
+  "platform": "PlayStation 3",
+  "kind": "emulator",
+  "homepage": "https://rpcs3.net",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\rpcs3",
+      "C:\\Emulators\\RPCS3",
+      "%LOCALAPPDATA%\\RPCS3",
+      "%LOCALAPPDATA%\\Programs\\RPCS3"
+    ],
+    "executables": [
+      "rpcs3.exe"
+    ]
+  },
+  "launch": {
+    "executable": "rpcs3.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "RPCS3.log",
+    "tail": 200
+  }
+}

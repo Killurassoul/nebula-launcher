@@ -1,0 +1,27 @@
+{
+  "id": "bsnes",
+  "name": "bsnes",
+  "platform": "Super Nintendo",
+  "kind": "emulator",
+  "homepage": "https://bsnes.dev",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\bsnes",
+      "%APPDATA%\\bsnes"
+    ],
+    "executables": [
+      "bsnes.exe"
+    ]
+  },
+  "launch": {
+    "executable": "bsnes.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "bsnes.log",
+    "tail": 200
+  }
+}

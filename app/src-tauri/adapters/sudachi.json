@@ -1,0 +1,28 @@
+{
+  "id": "sudachi",
+  "name": "Sudachi",
+  "platform": "Nintendo Switch",
+  "kind": "emulator",
+  "homepage": "https://github.com/sudachi-emu/sudachi",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\sudachi",
+      "C:\\Emulators\\Sudachi",
+      "%LOCALAPPDATA%\\sudachi"
+    ],
+    "executables": [
+      "sudachi.exe"
+    ]
+  },
+  "launch": {
+    "executable": "sudachi.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "sudachi.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "snes9x",
+  "name": "Snes9x",
+  "platform": "Super Nintendo",
+  "kind": "emulator",
+  "homepage": "https://www.snes9x.com",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\Snes9x",
+      "%APPDATA%\\Snes9x"
+    ],
+    "executables": [
+      "snes9x-x64.exe",
+      "snes9x.exe"
+    ]
+  },
+  "launch": {
+    "executable": "snes9x-x64.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "snes9x.log",
+    "tail": 200
+  }
+}

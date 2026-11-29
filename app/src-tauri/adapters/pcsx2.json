@@ -1,0 +1,30 @@
+{
+  "id": "pcsx2",
+  "name": "PCSX2",
+  "platform": "PlayStation 2",
+  "kind": "emulator",
+  "homepage": "https://pcsx2.net",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\PCSX2",
+      "C:\\Emulators\\PCSX2",
+      "%LOCALAPPDATA%\\PCSX2",
+      "%LOCALAPPDATA%\\Programs\\PCSX2"
+    ],
+    "executables": [
+      "pcsx2-qt.exe",
+      "pcsx2.exe"
+    ]
+  },
+  "launch": {
+    "executable": "pcsx2-qt.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "logs\\emulog.txt",
+    "tail": 200
+  }
+}

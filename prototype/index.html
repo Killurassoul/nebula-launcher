@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nebula — Launcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <div class="app">
+    <!-- Rail -->
+    <aside class="rail" aria-label="Navigation principale">
+      <button class="logo" id="logoBtn" title="Nebula">◈</button>
+      <nav class="rail-nav" id="railNav"></nav>
+      <div class="rail-bottom">
+        <button class="rail-btn" data-rail="settings" title="Paramètres"></button>
+        <div class="avatar" title="Uan">U</div>
+      </div>
+    </aside>
+
+    <!-- Library -->
+    <aside class="library" aria-label="Bibliothèque">
+      <div class="lib-head">
+        <div>
+          <div class="eyebrow">Collection</div>
+          <h1>Bibliothèque</h1>
+        </div>
+        <span class="count" id="gameCount">0</span>
+      </div>
+
+      <label class="search">
+        <span class="search-icon" id="searchIcon"></span>
+        <input id="searchInput" type="search" placeholder="Rechercher un jeu…" autocomplete="off" />
+      </label>
+
+      <div class="chips" id="platformChips"></div>
+      <div class="game-list" id="gameList"></div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <div class="top-chips" id="topChips"></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="topSearch" title="Rechercher"></button>
+          <button class="icon-btn" id="bellBtn" title="Notifications"></button>
+          <div class="hw-pill" id="hwPill" title="Matériel détecté">
+            <span class="dot"></span> RTX 2000 Ada · 8 GB
+          </div>
+          <div class="avatar sm" title="Uan">U</div>
+        </div>
+      </header>
+
+      <div class="scroll">
+        <section class="hero" id="hero" aria-live="polite"></section>
+
+        <section class="rows">
+          <div class="row-head">
+            <h2>Continuer</h2>
+            <button class="link" data-toast="Tout voir — à venir">Tout voir</button>
+          </div>
+          <div class="row" id="continueRow"></div>
+
+          <div class="row-head">
+            <h2>Récemment joué</h2>
+            <button class="link" data-toast="Historique — à venir">Historique</button>
+          </div>
+          <div class="row" id="recentRow"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Detail + AI -->
+    <aside class="detail" aria-label="Détail du jeu et assistant">
+      <div class="detail-scroll" id="detailScroll"></div>
+
+      <div class="ai-panel">
+        <div class="ai-head">
+          <div class="ai-title">
+            <span class="spark" id="aiSpark"></span>
+            <div>
+              <strong>Copilote Nebula</strong>
+              <span class="ai-status"><span class="dot online"></span> prêt · hors ligne</span>
+            </div>
+          </div>
+          <button class="icon-btn sm" id="aiClear" title="Effacer">⌫</button>
+        </div>
+        <div class="ai-messages" id="aiMessages"></div>
+        <div class="ai-quick" id="aiQuick"></div>
+        <form class="ai-input" id="aiForm">
+          <input id="aiInput" type="text" placeholder="Demande un réglage…" autocomplete="off" />
+          <button class="send" type="submit" title="Envoyer" id="sendIcon"></button>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <div class="floaters">
+    <button class="floater" id="syncBtn" title="Synchroniser la bibliothèque"></button>
+    <button class="floater primary" id="expandBtn" title="Plein écran"></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

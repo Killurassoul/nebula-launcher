@@ -1,0 +1,31 @@
+{
+  "id": "xbox-victory",
+  "name": "VIctory-NVIDIA",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\victory",
+      "%LOCALAPPDATA%\\Programs\\victory",
+      "%LOCALAPPDATA%\\VIctory",
+      "%APPDATA%\\victory",
+      "%USERPROFILE%\\VIctory-NVIDIA",
+      "C:\\Emulators\\VIctory-NVIDIA"
+    ],
+    "executables": [
+      "victory.exe",
+      "victory-play.exe",
+      "VIctory.exe"
+    ]
+  },
+  "launch": {
+    "executable": "victory.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

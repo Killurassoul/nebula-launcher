@@ -1,0 +1,30 @@
+{
+  "id": "xenia-edge",
+  "name": "Xenia Edge",
+  "platform": "Xbox 360",
+  "kind": "emulator",
+  "homepage": "https://github.com/has207/xenia-edge",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\Xenia Edge",
+      "%USERPROFILE%\\Downloads\\Xenia Edge",
+      "C:\\Emulators\\Xenia Edge"
+    ],
+    "executables": [
+      "xenia_edge.exe",
+      "xenia_canary.exe",
+      "xenia.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xenia_edge.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xenia.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "yuzu",
+  "name": "yuzu",
+  "platform": "Nintendo Switch",
+  "kind": "emulator",
+  "homepage": "https://yuzu-emu.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\yuzu",
+      "C:\\Emulators\\yuzu",
+      "%LOCALAPPDATA%\\yuzu"
+    ],
+    "executables": [
+      "yuzu.exe"
+    ]
+  },
+  "launch": {
+    "executable": "yuzu.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "yuzu.log",
+    "tail": 200
+  }
+}

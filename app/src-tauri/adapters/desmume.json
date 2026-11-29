@@ -1,0 +1,29 @@
+{
+  "id": "desmume",
+  "name": "DeSmuME",
+  "platform": "Nintendo DS",
+  "kind": "emulator",
+  "homepage": "https://desmume.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\DeSmuME",
+      "C:\\Emulators\\DeSmuME",
+      "%LOCALAPPDATA%\\DeSmuME"
+    ],
+    "executables": [
+      "DeSmuME.exe",
+      "desmume.exe"
+    ]
+  },
+  "launch": {
+    "executable": "DeSmuME.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "desmume.log",
+    "tail": 200
+  }
+}

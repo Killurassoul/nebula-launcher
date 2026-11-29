@@ -1,0 +1,26 @@
+{
+  "id": "battlenet",
+  "name": "Battle.net",
+  "platform": "PC",
+  "kind": "store",
+  "homepage": "https://www.blizzard.com",
+  "detect": {
+    "paths": [
+      "C:\\Program Files (x86)\\Battle.net",
+      "C:\\Program Files\\Battle.net"
+    ],
+    "executables": [
+      "Battle.net.exe",
+      "Battle.net Launcher.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Battle.net.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "Logs\\Battle.net.log",
+    "tail": 100
+  }
+}

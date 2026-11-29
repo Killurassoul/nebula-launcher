@@ -1,0 +1,28 @@
+{
+  "id": "redream",
+  "name": "Redream",
+  "platform": "Dreamcast",
+  "kind": "emulator",
+  "homepage": "https://redream.io",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\redream",
+      "C:\\Emulators\\redream",
+      "%LOCALAPPDATA%\\redream"
+    ],
+    "executables": [
+      "redream.exe"
+    ]
+  },
+  "launch": {
+    "executable": "redream.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "redream.log",
+    "tail": 200
+  }
+}

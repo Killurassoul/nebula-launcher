@@ -1,0 +1,28 @@
+{
+  "id": "lime3ds",
+  "name": "Lime3DS",
+  "platform": "Nintendo 3DS",
+  "kind": "emulator",
+  "homepage": "https://lime3ds.github.io",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Lime3DS",
+      "C:\\Emulators\\Lime3DS",
+      "%LOCALAPPDATA%\\Lime3DS"
+    ],
+    "executables": [
+      "lime3ds.exe"
+    ]
+  },
+  "launch": {
+    "executable": "lime3ds.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "lime3ds.log",
+    "tail": 200
+  }
+}

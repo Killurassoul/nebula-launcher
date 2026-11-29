@@ -1,0 +1,28 @@
+{
+  "id": "suyu",
+  "name": "Suyu",
+  "platform": "Nintendo Switch",
+  "kind": "emulator",
+  "homepage": "https://suyu.dev",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\suyu",
+      "C:\\Emulators\\Suyu",
+      "%LOCALAPPDATA%\\suyu"
+    ],
+    "executables": [
+      "suyu.exe"
+    ]
+  },
+  "launch": {
+    "executable": "suyu.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "suyu.log",
+    "tail": 200
+  }
+}

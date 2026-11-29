@@ -1,0 +1,30 @@
+{
+  "id": "cemu",
+  "name": "Cemu",
+  "platform": "Wii U",
+  "kind": "emulator",
+  "homepage": "https://cemu.info",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Cemu",
+      "C:\\Emulators\\Cemu",
+      "%LOCALAPPDATA%\\Cemu"
+    ],
+    "executables": [
+      "Cemu.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Cemu.exe",
+    "args": [
+      "-g",
+      "{game_path}",
+      "-f"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "Cemu.log",
+    "tail": 200
+  }
+}

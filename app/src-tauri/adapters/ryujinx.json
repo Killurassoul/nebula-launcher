@@ -1,0 +1,30 @@
+{
+  "id": "ryujinx",
+  "name": "Ryujinx",
+  "platform": "Nintendo Switch",
+  "kind": "emulator",
+  "homepage": "https://ryujinx.app",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Ryujinx",
+      "C:\\Emulators\\Ryujinx",
+      "%LOCALAPPDATA%\\Ryujinx",
+      "%LOCALAPPDATA%\\Programs\\Ryujinx"
+    ],
+    "executables": [
+      "Ryujinx.exe",
+      "ryujinx.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Ryujinx.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "Ryujinx.log",
+    "tail": 200
+  }
+}

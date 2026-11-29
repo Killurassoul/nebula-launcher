@@ -1,0 +1,27 @@
+{
+  "id": "mame",
+  "name": "MAME",
+  "platform": "Arcade",
+  "kind": "emulator",
+  "homepage": "https://www.mamedev.org",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\MAME",
+      "%APPDATA%\\MAME"
+    ],
+    "executables": [
+      "mame.exe"
+    ]
+  },
+  "launch": {
+    "executable": "mame.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "error.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vitoriabr",
+  "name": "VItoriaBr",
+  "platform": "Xbox Series",
+  "kind": "compatibility",
+  "homepage": "https://github.com/uiliannn/VItoriaBr",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\VItoriaBr",
+      "%USERPROFILE%\\VItoriaBr",
+      "C:\\Emulators\\VItoriaBr",
+      "C:\\Tools\\VItoriaBr"
+    ],
+    "executables": [
+      "VItoriaBr.exe",
+      "victoria.exe",
+      "victory.exe"
+    ]
+  },
+  "launch": {
+    "executable": "VItoriaBr.exe",
+    "args": [],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "victory.log",
+    "tail": 200
+  }
+}

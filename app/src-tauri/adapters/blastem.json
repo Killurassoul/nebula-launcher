@@ -1,0 +1,27 @@
+{
+  "id": "blastem",
+  "name": "BlastEm",
+  "platform": "Mega Drive / Genesis",
+  "kind": "emulator",
+  "homepage": "https://www.retrodev.com/blastem",
+  "detect": {
+    "paths": [
+      "C:\\Emulators\\BlastEm",
+      "%APPDATA%\\BlastEm"
+    ],
+    "executables": [
+      "blastem.exe"
+    ]
+  },
+  "launch": {
+    "executable": "blastem.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "blastem.log",
+    "tail": 200
+  }
+}

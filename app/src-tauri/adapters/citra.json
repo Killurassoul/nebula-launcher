@@ -1,0 +1,29 @@
+{
+  "id": "citra",
+  "name": "Citra",
+  "platform": "Nintendo 3DS",
+  "kind": "emulator",
+  "homepage": "https://citra-emu.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Citra",
+      "C:\\Emulators\\Citra",
+      "%LOCALAPPDATA%\\Citra"
+    ],
+    "executables": [
+      "citra-qt.exe",
+      "citra.exe"
+    ]
+  },
+  "launch": {
+    "executable": "citra-qt.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "citra.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "xemu",
+  "name": "xemu",
+  "platform": "Xbox",
+  "kind": "emulator",
+  "homepage": "https://xemu.app",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\xemu",
+      "C:\\Emulators\\xemu",
+      "%LOCALAPPDATA%\\Programs\\xemu"
+    ],
+    "executables": [
+      "xemu.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xemu.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xemu.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "xenia-canary",
+  "name": "Xenia Canary",
+  "platform": "Xbox 360",
+  "kind": "emulator",
+  "homepage": "https://github.com/xenia-canary/xenia-canary",
+  "detect": {
+    "paths": [
+      "%LOCALAPPDATA%\\Xenia Canary",
+      "C:\\Emulators\\Xenia Canary"
+    ],
+    "executables": [
+      "xenia_canary.exe"
+    ]
+  },
+  "launch": {
+    "executable": "xenia_canary.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "xenia.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mesen",
+  "name": "Mesen",
+  "platform": "NES",
+  "kind": "emulator",
+  "homepage": "https://www.mesen.ca",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Mesen",
+      "C:\\Emulators\\Mesen"
+    ],
+    "executables": [
+      "Mesen.exe"
+    ]
+  },
+  "launch": {
+    "executable": "Mesen.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "Mesen.log",
+    "tail": 200
+  }
+}

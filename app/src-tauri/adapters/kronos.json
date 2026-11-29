@@ -1,0 +1,27 @@
+{
+  "id": "kronos",
+  "name": "Kronos",
+  "platform": "Saturn / ST-V",
+  "kind": "emulator",
+  "homepage": "https://github.com/FCare/Kronos",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Kronos",
+      "C:\\Emulators\\Kronos"
+    ],
+    "executables": [
+      "kronos.exe"
+    ]
+  },
+  "launch": {
+    "executable": "kronos.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "kronos.log",
+    "tail": 200
+  }
+}

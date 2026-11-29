@@ -1,0 +1,28 @@
+{
+  "id": "flycast",
+  "name": "Flycast",
+  "platform": "Dreamcast / Naomi",
+  "kind": "emulator",
+  "homepage": "https://flycast.net",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\flycast",
+      "C:\\Emulators\\Flycast",
+      "%LOCALAPPDATA%\\flycast"
+    ],
+    "executables": [
+      "flycast.exe"
+    ]
+  },
+  "launch": {
+    "executable": "flycast.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "flycast.log",
+    "tail": 200
+  }
+}

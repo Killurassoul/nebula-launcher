@@ -1,0 +1,28 @@
+{
+  "id": "azahar",
+  "name": "Azahar",
+  "platform": "Nintendo 3DS",
+  "kind": "emulator",
+  "homepage": "https://azahar-emu.org",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\Azahar",
+      "C:\\Emulators\\Azahar",
+      "%LOCALAPPDATA%\\Azahar"
+    ],
+    "executables": [
+      "azahar.exe"
+    ]
+  },
+  "launch": {
+    "executable": "azahar.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "azahar.log",
+    "tail": 200
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "melonds",
+  "name": "melonDS",
+  "platform": "Nintendo DS",
+  "kind": "emulator",
+  "homepage": "https://melonds.kuribo64.net",
+  "detect": {
+    "paths": [
+      "%APPDATA%\\melonDS",
+      "C:\\Emulators\\melonDS",
+      "%LOCALAPPDATA%\\melonDS"
+    ],
+    "executables": [
+      "melonDS.exe"
+    ]
+  },
+  "launch": {
+    "executable": "melonDS.exe",
+    "args": [
+      "{game_path}"
+    ],
+    "working_dir": "{install_dir}"
+  },
+  "log": {
+    "file": "melonDS.log",
+    "tail": 200
+  }
+}
