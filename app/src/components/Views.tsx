@@ -94,15 +94,22 @@ export function RunnersView({ onBack, notify }: { onBack: () => void; notify: (m
 
   // 53 couches, ce n’est utilisable qu’avec un tri : ce qui est installé d’abord,
   // puis un filtre par console et une recherche.
-  const platforms = ['Tous', ...Array.from(new Set(cards.map(c => c.platform)))]
+  const perPlatform = new Map<string, number>()
+  for (const card of cards) perPlatform.set(card.platform, (perPlatform.get(card.platform) ?? 0) + 1)
+  const mainPlatforms = [...perPlatform.entries()].filter(([, n]) => n >= 3).map(([p]) => p)
+  const rarePlatforms = new Set([...perPlatform.keys()].filter(p => !mainPlatforms.includes(p)))
+  const platforms = ['Tous', ...mainPlatforms, ...(rarePlatforms.size ? ['Autres'] : [])]
+  const matchesPlatform = (platform: string) =>
+    plat === 'Tous' || (plat === 'Autres' ? rarePlatforms.has(platform) : platform === plat)
+
   const visible = cards
-    .filter(c => plat === 'Tous' || c.platform === plat)
+    .filter(c => matchesPlatform(c.platform))
     .filter(c => !onlyMine || c.installed)
     .filter(c => {
       const q = query.trim().toLowerCase()
       return !q || `${c.name} ${c.platform} ${c.kind}`.toLowerCase().includes(q)
     })
-    .sort((a, b) => Number(b.installed) - Number(a.installed) || a.name.localeCompare(b.name))
+    .sort((a, b) => Number(b.installed) - Number(a.installed))
 
   const refresh = async () => {
     setBusy('refresh')

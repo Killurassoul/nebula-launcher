@@ -1039,12 +1039,17 @@ input[type="range"]::-webkit-slider-thumb {
   background: var(--surface); border: 1px solid var(--border);
 }
 .rtools-search {
-  flex: 1 1 220px; min-width: 180px; padding: 9px 12px;
+  flex: 0 1 240px; min-width: 160px; padding: 9px 12px;
   border-radius: 9px; border: 1px solid var(--border);
   background: rgba(4, 50, 34, .35); color: var(--text); font: inherit; font-size: 12.5px;
 }
 .rtools-search:focus { outline: none; border-color: rgba(159, 216, 182, .5); }
-.rtools-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.rtools-chips {
+  display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto;
+  max-width: 100%; padding-bottom: 2px; scrollbar-width: thin;
+}
+.rtools-chips::-webkit-scrollbar { height: 4px; }
+.rtools-chips::-webkit-scrollbar-thumb { background: rgba(246, 233, 217, .18); border-radius: 4px; }
 .rtools-chip {
   padding: 5px 10px; border-radius: 999px; font: inherit; font-size: 11px; font-weight: 600;
   color: var(--muted); background: transparent; border: 1px solid var(--border); cursor: pointer;
